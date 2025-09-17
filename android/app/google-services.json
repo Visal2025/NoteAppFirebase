@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "692331840881",
+    "project_id": "newnoteapp-33ed0",
+    "storage_bucket": "newnoteapp-33ed0.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:692331840881:android:bb92457ad53a57e28522d0",
+        "android_client_info": {
+          "package_name": "com.example.noteapp_firebase"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDnUWGVu1A-JZHkQYIzQ33Ju5YXV9J0aM4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
